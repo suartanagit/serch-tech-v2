@@ -161,21 +161,76 @@ def print_progress(url_number: int, total_urls: int, status: str, detail: str = 
     print(message, flush=True)
 
 
+def load_existing_documents() -> dict[str, dict]:
+    """Memuat dokumen lama dan mengelompokkannya berdasarkan URL sumber."""
+    if not config.DOCUMENTS_FILE.exists():
+        return {}
+
+    try:
+        with config.DOCUMENTS_FILE.open("r", encoding="utf-8") as file:
+            documents = json.load(file)
+        return {document["source"]: document for document in documents if document.get("source")}
+    except Exception:
+        return {}
+
+
+def load_existing_raw_html() -> dict[str, str]:
+    """Memuat HTML mentah lama ke memori sebelum folder raw dibersihkan."""
+    raw_html: dict[str, str] = {}
+    for raw_file in config.RAW_DIR.glob("D*.html"):
+        try:
+            raw_html[raw_file.stem] = raw_file.read_text(encoding="utf-8")
+        except Exception:
+            continue
+    return raw_html
+
+
 def main() -> None:
     """Menjalankan proses crawler dari awal sampai penyimpanan dokumen dan log."""
     config.RAW_DIR.mkdir(parents=True, exist_ok=True)
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     urls = load_urls(config.URLS_FILE)
+    existing_documents = load_existing_documents()
+    existing_raw_html = load_existing_raw_html()
+
+    for raw_file in config.RAW_DIR.glob("D*.html"):
+        try:
+            raw_file.unlink()
+        except Exception:
+            continue
+
     robots_cache: dict[str, robotparser.RobotFileParser] = {}
     documents: list[dict] = []
     log_lines: list[str] = []
     category_counts: Counter[str] = Counter()
 
     print(f"Memulai crawler untuk {len(urls)} URL...", flush=True)
+    print("URL yang masih ada pada data lama akan dipakai dari cache.", flush=True)
 
     for url_number, url in enumerate(urls, start=1):
         print_progress(url_number, len(urls), "MEMPROSES", url)
+
+        cached_document = existing_documents.get(url)
+        if cached_document is not None:
+            new_doc_id = f"D{len(documents) + 1:03d}"
+            document = dict(cached_document)
+            document["doc_id"] = new_doc_id
+            document["metadata"] = dict(cached_document.get("metadata", {}))
+            documents.append(document)
+
+            category = document["metadata"].get("category", "Lainnya")
+            category_counts[category] += 1
+            log_lines.append(f"{url} | BERHASIL | dipakai dari cache, kategori {category}, dokumen {new_doc_id}")
+
+            old_doc_id = cached_document.get("doc_id")
+            if old_doc_id in existing_raw_html:
+                raw_file = config.RAW_DIR / f"{new_doc_id}.html"
+                raw_file.write_text(existing_raw_html[old_doc_id], encoding="utf-8")
+
+            print_progress(url_number, len(urls), "BERHASIL-DARI-CACHE", f"kategori {category}, dokumen {new_doc_id}")
+            continue
+
         allowed, reason = can_fetch(url, robots_cache)
         if not allowed:
             log_lines.append(f"{url} | GAGAL | {reason}")
@@ -186,14 +241,6 @@ def main() -> None:
         if fetch_error:
             log_lines.append(f"{url} | GAGAL | {fetch_error}")
             print_progress(url_number, len(urls), "GAGAL", fetch_error)
-            continue
-
-        try:
-            raw_file = config.RAW_DIR / f"D{url_number:03d}.html"
-            raw_file.write_text(html or "", encoding="utf-8")
-        except Exception as error:
-            log_lines.append(f"{url} | GAGAL | Gagal menyimpan HTML mentah: {error}")
-            print_progress(url_number, len(urls), "GAGAL", f"Gagal menyimpan HTML mentah: {error}")
             continue
 
         try:
