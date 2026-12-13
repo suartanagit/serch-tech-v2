@@ -1,12 +1,30 @@
-https://www.telkomsel.com/jelajah/jelajah-lifestyle/serba-serbi-ram-fungsi-cara-kerja-jenis-dan-tips-memilihnya | BERHASIL | dipakai dari cache, kategori RAM, dokumen D001
-https://www.viva.co.id/gaya-hidup/digilife/1946087-sodimm-ddr4-vs-ddr5-apa-perbedaannya-dan-mana-yang-cocok-untuk-laptop-yang-tepat | BERHASIL | dipakai dari cache, kategori RAM, dokumen D002
-https://gamebrott.com/8-perbedaan-ram-ddr4-dan-ddr5 | GAGAL | Dilarang robots.txt untuk https://gamebrott.com/robots.txt
-https://techno.viva.co.id/gadget/7920-dilema-laptop-intel-vs-amd-panduan-memilih-prosesor-sesuai-kebutuhan-kamu | BERHASIL | dipakai dari cache, kategori CPU, dokumen D003
-https://gadget.viva.co.id/tech/53948-intel-core-ultra-9-4970k-bfc-muncul-di-geekbench-siap-jegal-dominasi-amd-ryzen-x3d | BERHASIL | dipakai dari cache, kategori CPU, dokumen D004
-https://www.medcom.id/teknologi/news-teknologi/aNrj8LgN-alasan-laptop-dengan-intel-core-ultra-200h-series-punya-performa-terbaik | BERHASIL | dipakai dari cache, kategori CPU, dokumen D005
-https://www.erablue.id/blog/daftar-prosesor-laptop-terbaik-1569703 | BERHASIL | dipakai dari cache, kategori CPU, dokumen D006
-https://www.idntimes.com/tech/trend/komponen-komputer-dan-fungsinya-yang-wajib-diketahui-00-vs37w-b8f7k0/amp | BERHASIL | dipakai dari cache, kategori CPU, dokumen D007
-https://www.hp.com/id-id/tech-takes/components/explainer/what-is-processor-speed.html | BERHASIL | dipakai dari cache, kategori CPU, dokumen D008
-https://www.hp.com/id-en/shop/tech-takes/post/intel-processor-guide | BERHASIL | dipakai dari cache, kategori CPU, dokumen D009
-https://aws.amazon.com/id/what-is/cpu/ | BERHASIL | dipakai dari cache, kategori CPU, dokumen D010
-https://eraspace.com/artikel/post/jenis-jenis-prosesor-intel-berdasarkan-tingkatan-dan-kemampuannya | BERHASIL | dipakai dari cache, kategori CPU, dokumen D011
+https://inet.detik.com/cyberlife/d-6972929/memahami-fungsi-ram-pada-perangkat-komputer-dan-cara-kerjanya | BERHASIL | kategori RAM, dokumen D001
+https://inet.detik.com/consumer/d-6989194/pahami-fungsi-ram-pada-komputer-dan-laptop | BERHASIL | kategori RAM, dokumen D002
+https://www.idntimes.com/tech/trend/pengertian-apa-itu-ram-pengertian-fungsi-jenis-00-kkx41-z6j9mw | BERHASIL | kategori RAM, dokumen D003
+https://www.merdeka.com/teknologi/read/7938856/ram-fungsi-cara-kerja-dan-jenis-jenisnya-yang-penting-diketahui | BERHASIL | kategori RAM, dokumen D004
+https://www.fortuneidn.com/tech/ram-pengertian-fungsi-struktur-dan-jenisnya-00-z4fpb-pk8l1h | BERHASIL | kategori RAM, dokumen D005
+https://inet.detik.com/cyberlife/d-6908351/mengenal-cpu-pengertian-fungsi-dan-cara-kerjanya-di-komputer | BERHASIL | kategori CPU, dokumen D006
+https://www.erablue.id/blog/apa-itu-prosesor-1574553 | BERHASIL | kategori CPU, dokumen D007
+https://www.viva.co.id/gaya-hidup/digilife/1925322-core-i5-core-i7-ryzen-5-atau-ryzen-7-ini-cara-memilih-prosesor-laptop-untuk-pekerjaan-desain-grafis | BERHASIL | kategori CPU, dokumen D008
+https://www.telkomsel.com/jelajah/jelajah-lifestyle/sebelum-beli-kenali-dulu-perbedaan-ryzen-dan-intel | BERHASIL | kategori CPU, dokumen D009
+https://www.idntimes.com/tech/gadget/perbedaan-intel-vs-amd-lengkap-c1c2-01-mfwcp-rzrh6l/amp | BERHASIL | kategori CPU, dokumen D010
+https://www.medcom.id/teknologi/tips-trik/8koz56Rb-mengenal-gpu-dan-perkembanganya-dalam-dunia-komputer | BERHASIL | kategori GPU, dokumen D011
+https://support.microsoft.com/id-ID/Windows/Experience/Compatibility/all-about-graphics-processing-units-gpus | BERHASIL | kategori GPU, dokumen D012
+https://www.fortuneidn.com/tech/apa-itu-vga-pengertian-fungsi-dan-jenisnya-00-z4fpb-q4j8k1 | BERHASIL | kategori GPU, dokumen D013
+https://www.erablue.id/blog/perbedaan-gpu-vga-1572450 | BERHASIL | kategori GPU, dokumen D014
+https://www.erablue.id/blog/nvidia-geforce-1577275 | BERHASIL | kategori GPU, dokumen D015
+https://gadget.viva.co.id/tech/53831-amd-radeon-salip-penjualan-nvidia-geforce-lonjakan-harga-gpu-jadi-penentu | BERHASIL | kategori GPU, dokumen D016
+https://gadget.viva.co.id/gadget/53854-harga-gpu-makin-tidak-terjangkau-pengiriman-kartu-grafis-dunia-anjlok-99-persen | BERHASIL | kategori GPU, dokumen D017
+https://gadget.viva.co.id/tech/53521-nvidia-pangkas-pembiayaan-ai-mengapa-kartu-grafis-geforce-tetap-mahal-hingga-2027 | BERHASIL | kategori GPU, dokumen D018
+https://www.telkomsel.com/jelajah/jelajah-lifestyle/serba-serbi-ram-fungsi-cara-kerja-jenis-dan-tips-memilihnya | BERHASIL | kategori RAM, dokumen D019
+https://www.viva.co.id/gaya-hidup/digilife/1946087-sodimm-ddr4-vs-ddr5-apa-perbedaannya-dan-mana-yang-cocok-untuk-laptop-yang-tepat | BERHASIL | kategori RAM, dokumen D020
+https://www.idntimes.com/tech/gadget/ram-macbook-c1c2-01-r14pk-q7ym2z | BERHASIL | dipakai dari cache, kategori RAM, dokumen D021
+https://gadget.viva.co.id/tech/53948-intel-core-ultra-9-4970k-bfc-muncul-di-geekbench-siap-jegal-dominasi-amd-ryzen-x3d | BERHASIL | kategori CPU, dokumen D022
+https://www.medcom.id/teknologi/news-teknologi/aNrj8LgN-alasan-laptop-dengan-intel-core-ultra-200h-series-punya-performa-terbaik | BERHASIL | kategori CPU, dokumen D023
+https://www.erablue.id/blog/daftar-prosesor-laptop-terbaik-1569703 | BERHASIL | kategori CPU, dokumen D024
+https://www.idntimes.com/tech/trend/komponen-komputer-dan-fungsinya-yang-wajib-diketahui-00-vs37w-b8f7k0/amp | BERHASIL | kategori CPU, dokumen D025
+https://www.hp.com/id-id/tech-takes/components/explainer/what-is-processor-speed.html | BERHASIL | kategori CPU, dokumen D026
+https://www.hp.com/id-en/shop/tech-takes/post/intel-processor-guide | BERHASIL | kategori CPU, dokumen D027
+https://aws.amazon.com/id/what-is/cpu/ | BERHASIL | kategori CPU, dokumen D028
+https://eraspace.com/artikel/post/jenis-jenis-prosesor-intel-berdasarkan-tingkatan-dan-kemampuannya | BERHASIL | kategori CPU, dokumen D029
+https://www.hp.com/id-en/shop/tech-takes/post/ai-laptop-processor-comparison-snapdragon-ryzen-intel | BERHASIL | dipakai dari cache, kategori CPU, dokumen D030

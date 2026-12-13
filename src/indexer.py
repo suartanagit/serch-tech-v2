@@ -28,12 +28,16 @@ def build_index() -> dict[str, Any]:
     with config.DOCUMENTS_FILE.open("r", encoding="utf-8") as file:
         documents = json.load(file)
 
+    print(f"Memulai pembuatan indeks untuk {len(documents)} dokumen...", flush=True)
+
     inverted_index: dict[str, dict[str, int]] = {}
     doc_lengths: dict[str, int] = {}
     doc_ids: list[str] = []
 
-    for document in documents:
+    for document_number, document in enumerate(documents, start=1):
         doc_id = document["doc_id"]
+        print(f"[{document_number}/{len(documents)}] MEMPROSES {doc_id}", flush=True)
+
         doc_ids.append(doc_id)
 
         # Judul digabung dengan isi agar kata pada judul juga memengaruhi pencarian.
@@ -46,6 +50,14 @@ def build_index() -> dict[str, Any]:
             if term not in inverted_index:
                 inverted_index[term] = {}
             inverted_index[term][doc_id] = frequency
+
+        print(
+            f"[{document_number}/{len(documents)}] SELESAI {doc_id}: "
+            f"{len(tokens)} token, {len(term_frequencies)} term unik",
+            flush=True,
+        )
+
+    print("\nMembentuk statistik dokumen dan document frequency...", flush=True)
 
     doc_freq = {
         term: len(postings)
@@ -67,7 +79,9 @@ def build_index() -> dict[str, Any]:
         "doc_ids": doc_ids,
     }
 
+    print(f"Menulis indeks ke {config.INDEX_FILE}...", flush=True)
     save_index(index, config.INDEX_FILE)
+    print("Indeks berhasil disimpan.", flush=True)
 
     print(f"Jumlah dokumen: {num_docs}")
     print(f"Ukuran kosakata: {len(inverted_index)}")
