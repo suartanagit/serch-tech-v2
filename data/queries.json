@@ -1,0 +1,77 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "ram ddr5",
+    "type": "pendek"
+  },
+  {
+    "query_id": "Q02",
+    "query": "gpu",
+    "type": "pendek"
+  },
+  {
+    "query_id": "Q03",
+    "query": "prosesor gaming",
+    "type": "pendek"
+  },
+  {
+    "query_id": "Q04",
+    "query": "core cpu",
+    "type": "pendek"
+  },
+  {
+    "query_id": "Q05",
+    "query": "kecepatan RAM DDR4 3200 MHz",
+    "type": "spesifik"
+  },
+  {
+    "query_id": "Q06",
+    "query": "jumlah core Ryzen 5",
+    "type": "spesifik"
+  },
+  {
+    "query_id": "Q07",
+    "query": "VRAM kartu grafis RTX 4060",
+    "type": "spesifik"
+  },
+  {
+    "query_id": "Q08",
+    "query": "kapasitas RAM laptop Intel Core",
+    "type": "spesifik"
+  },
+  {
+    "query_id": "Q09",
+    "query": "berapa kapasitas RAM yang cukup untuk gaming",
+    "type": "bahasa_alami"
+  },
+  {
+    "query_id": "Q10",
+    "query": "bagaimana cara memilih GPU untuk laptop editing video",
+    "type": "bahasa_alami"
+  },
+  {
+    "query_id": "Q11",
+    "query": "prosesor apa yang cocok untuk desain grafis",
+    "type": "bahasa_alami"
+  },
+  {
+    "query_id": "Q12",
+    "query": "kapan sebaiknya pengguna melakukan upgrade RAM",
+    "type": "bahasa_alami"
+  },
+  {
+    "query_id": "Q13",
+    "query": "prosessor",
+    "type": "sulit"
+  },
+  {
+    "query_id": "Q14",
+    "query": "vram gpu",
+    "type": "sulit"
+  },
+  {
+    "query_id": "Q15",
+    "query": "kartu grafis rysen 5",
+    "type": "sulit"
+  }
+]

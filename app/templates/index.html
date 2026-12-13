@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SearchTech</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="home-page">
+    <main class="home-main">
+        <h1 class="brand-logo" aria-label="SearchTech">
+            <span class="logo-blue">S</span><span class="logo-red">e</span><span class="logo-yellow">a</span><span class="logo-blue">r</span><span class="logo-green">c</span><span class="logo-red">h</span><span class="logo-blue">T</span><span class="logo-yellow">e</span><span class="logo-green">c</span><span class="logo-red">h</span>
+        </h1>
+
+        <form class="search-form home-form" action="/search" method="get">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+                <input id="search-input" type="search" name="q" placeholder="Cari RAM, CPU, atau GPU" autocomplete="off">
+            </div>
+
+            <fieldset class="model-options" aria-label="Model pencarian">
+                <label><input type="radio" name="model" value="tfidf"> TF-IDF</label>
+                <label><input type="radio" name="model" value="bm25" checked> BM25</label>
+            </fieldset>
+
+            <button class="search-button" type="submit" disabled>Cari di SearchTech</button>
+        </form>
+
+        <p class="home-description">Mesin pencari spesifikasi hardware: RAM, CPU, dan GPU</p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>

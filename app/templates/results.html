@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ q }} - SearchTech</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="results-page">
+    <header class="results-header">
+        <a class="mini-brand" href="/" aria-label="Kembali ke beranda">
+            <span class="logo-blue">S</span><span class="logo-red">e</span><span class="logo-yellow">a</span><span class="logo-blue">r</span><span class="logo-green">c</span><span class="logo-red">h</span><span class="logo-blue">T</span><span class="logo-yellow">e</span><span class="logo-green">c</span><span class="logo-red">h</span>
+        </a>
+
+        <form class="search-form top-form" action="/search" method="get">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+                <input id="search-input" type="search" name="q" value="{{ q }}" autocomplete="off">
+                <button class="search-submit-icon" type="submit" aria-label="Cari" title="Cari">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+                </button>
+            </div>
+            <select class="model-select" name="model" aria-label="Model pencarian">
+                <option value="tfidf" {% if model == 'tfidf' %}selected{% endif %}>TF-IDF</option>
+                <option value="bm25" {% if model == 'bm25' %}selected{% endif %}>BM25</option>
+            </select>
+        </form>
+    </header>
+
+    <main class="results-main">
+        <p class="search-stats">Sekitar {{ total }} hasil ({{ elapsed }} detik) - Model: {{ model_label }}</p>
+
+        {% if total == 0 %}
+            <section class="no-results">
+                <h1>Tidak ada dokumen yang cocok dengan '{{ q }}'.</h1>
+                <p>Saran: periksa ejaan, gunakan kata kunci lain, atau coba istilah yang lebih umum.</p>
+            </section>
+        {% else %}
+            <section class="result-list" aria-label="Daftar hasil pencarian">
+                {% for result in results %}
+                    <article class="result-item">
+                        <p class="result-url" title="{{ result.url }}">{{ result.url }}</p>
+                        <h2>
+                            <a href="{{ result.url }}" target="_blank" rel="noopener noreferrer">{{ result.title }}</a>
+                        </h2>
+                        <p class="result-snippet">{{ result.snippet | safe }}</p>
+                    </article>
+                {% endfor %}
+            </section>
+        {% endif %}
+
+        {% if total_pages > 1 %}
+            <nav class="pagination" aria-label="Paginasi hasil">
+                {% if has_prev %}
+                    <a class="page-button" href="/search?q={{ q | urlencode }}&amp;model={{ model }}&amp;page={{ page - 1 }}">Sebelumnya</a>
+                {% else %}
+                    <span class="page-button is-disabled">Sebelumnya</span>
+                {% endif %}
+
+                <span class="page-status">Halaman {{ page }} dari {{ total_pages }}</span>
+
+                {% if has_next %}
+                    <a class="page-button" href="/search?q={{ q | urlencode }}&amp;model={{ model }}&amp;page={{ page + 1 }}">Berikutnya</a>
+                {% else %}
+                    <span class="page-button is-disabled">Berikutnya</span>
+                {% endif %}
+            </nav>
+        {% endif %}
+    </main>
+
+    <footer class="site-footer">SearchTech - Tugas Information Retrieval</footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>

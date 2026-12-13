@@ -1,0 +1,12 @@
+https://www.telkomsel.com/jelajah/jelajah-lifestyle/serba-serbi-ram-fungsi-cara-kerja-jenis-dan-tips-memilihnya | BERHASIL | kategori RAM, dokumen D001
+https://www.viva.co.id/gaya-hidup/digilife/1946087-sodimm-ddr4-vs-ddr5-apa-perbedaannya-dan-mana-yang-cocok-untuk-laptop-yang-tepat | BERHASIL | kategori RAM, dokumen D002
+https://gamebrott.com/8-perbedaan-ram-ddr4-dan-ddr5 | GAGAL | Dilarang robots.txt untuk https://gamebrott.com/robots.txt
+https://techno.viva.co.id/gadget/7920-dilema-laptop-intel-vs-amd-panduan-memilih-prosesor-sesuai-kebutuhan-kamu | BERHASIL | kategori CPU, dokumen D003
+https://gadget.viva.co.id/tech/53948-intel-core-ultra-9-4970k-bfc-muncul-di-geekbench-siap-jegal-dominasi-amd-ryzen-x3d | BERHASIL | kategori CPU, dokumen D004
+https://www.medcom.id/teknologi/news-teknologi/aNrj8LgN-alasan-laptop-dengan-intel-core-ultra-200h-series-punya-performa-terbaik | BERHASIL | kategori CPU, dokumen D005
+https://www.erablue.id/blog/daftar-prosesor-laptop-terbaik-1569703 | BERHASIL | kategori CPU, dokumen D006
+https://www.idntimes.com/tech/trend/komponen-komputer-dan-fungsinya-yang-wajib-diketahui-00-vs37w-b8f7k0/amp | BERHASIL | kategori CPU, dokumen D007
+https://www.hp.com/id-id/tech-takes/components/explainer/what-is-processor-speed.html | BERHASIL | kategori CPU, dokumen D008
+https://www.hp.com/id-en/shop/tech-takes/post/intel-processor-guide | BERHASIL | kategori CPU, dokumen D009
+https://aws.amazon.com/id/what-is/cpu/ | BERHASIL | kategori CPU, dokumen D010
+https://eraspace.com/artikel/post/jenis-jenis-prosesor-intel-berdasarkan-tingkatan-dan-kemampuannya | BERHASIL | kategori CPU, dokumen D011

@@ -1,0 +1,3 @@
+query_id,query,type,model,p_at_5,ndcg_at_5,time_ms
+RATA-RATA,,SEMUA,tfidf,0.000000,0.000000,0.000000
+RATA-RATA,,SEMUA,bm25,0.000000,0.000000,0.000000

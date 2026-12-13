@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-12-13T09:22:53+08:00",
+  "git_commit": "tidak tersedia",
+  "DATASET_VERSION": "v1",
+  "jumlah_dokumen": 18,
+  "md5_documents_json": "f9215852ce8b7a404510ee1730b7dad6",
+  "preprocessing": {
+    "case_folding": true,
+    "token_regex": "[a-z0-9]+",
+    "stopword_sastrawi": true,
+    "stem_sastrawi": true,
+    "stem_token_angka_dinonaktifkan": true,
+    "stem_cache": true
+  },
+  "parameters": {
+    "k1": 1.5,
+    "b": 0.75,
+    "EVAL_K": 5
+  },
+  "rata_rata_metrik_per_model": {
+    "tfidf": {
+      "p_at_5": 0.0,
+      "ndcg_at_5": 0.0,
+      "time_ms": 0.0
+    },
+    "bm25": {
+      "p_at_5": 0.0,
+      "ndcg_at_5": 0.0,
+      "time_ms": 0.0
+    }
+  },
+  "hasil_per_query": {}
+}
