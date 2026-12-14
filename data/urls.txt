@@ -1,14 +1,39 @@
 # Tempelkan 30 URL dokumen asli, satu URL per baris.
 # Baris yang diawali tanda # akan diabaikan oleh crawler.
+
+# ===== RAM (5) =====
+https://inet.detik.com/cyberlife/d-6972929/memahami-fungsi-ram-pada-perangkat-komputer-dan-cara-kerjanya
+https://inet.detik.com/consumer/d-6989194/pahami-fungsi-ram-pada-komputer-dan-laptop
+https://www.idntimes.com/tech/trend/pengertian-apa-itu-ram-pengertian-fungsi-jenis-00-kkx41-z6j9mw
+https://www.merdeka.com/teknologi/read/7938856/ram-fungsi-cara-kerja-dan-jenis-jenisnya-yang-penting-diketahui
+https://www.fortuneidn.com/tech/ram-pengertian-fungsi-struktur-dan-jenisnya-00-z4fpb-pk8l1h
+
+# ===== CPU / Prosesor (5) =====
+https://inet.detik.com/cyberlife/d-6908351/mengenal-cpu-pengertian-fungsi-dan-cara-kerjanya-di-komputer
+https://www.erablue.id/blog/apa-itu-prosesor-1574553
+https://www.viva.co.id/gaya-hidup/digilife/1925322-core-i5-core-i7-ryzen-5-atau-ryzen-7-ini-cara-memilih-prosesor-laptop-untuk-pekerjaan-desain-grafis
+https://www.telkomsel.com/jelajah/jelajah-lifestyle/sebelum-beli-kenali-dulu-perbedaan-ryzen-dan-intel
+https://www.idntimes.com/tech/gadget/perbedaan-intel-vs-amd-lengkap-c1c2-01-mfwcp-rzrh6l/amp
+
+# ===== GPU / Kartu Grafis (8) =====
+https://www.medcom.id/teknologi/tips-trik/8koz56Rb-mengenal-gpu-dan-perkembanganya-dalam-dunia-komputer
+https://support.microsoft.com/id-ID/Windows/Experience/Compatibility/all-about-graphics-processing-units-gpus
+https://www.fortuneidn.com/tech/apa-itu-vga-pengertian-fungsi-dan-jenisnya-00-z4fpb-q4j8k1
+https://www.erablue.id/blog/perbedaan-gpu-vga-1572450
+https://www.erablue.id/blog/nvidia-geforce-1577275
+https://gadget.viva.co.id/tech/53831-amd-radeon-salip-penjualan-nvidia-geforce-lonjakan-harga-gpu-jadi-penentu
+https://gadget.viva.co.id/gadget/53854-harga-gpu-makin-tidak-terjangkau-pengiriman-kartu-grafis-dunia-anjlok-99-persen
+https://gadget.viva.co.id/tech/53521-nvidia-pangkas-pembiayaan-ai-mengapa-kartu-grafis-geforce-tetap-mahal-hingga-2027
+
+
 # ===== LINK PENGGANTI =====
 
 # link pengganti - RAM (3)
 https://www.telkomsel.com/jelajah/jelajah-lifestyle/serba-serbi-ram-fungsi-cara-kerja-jenis-dan-tips-memilihnya
 https://www.viva.co.id/gaya-hidup/digilife/1946087-sodimm-ddr4-vs-ddr5-apa-perbedaannya-dan-mana-yang-cocok-untuk-laptop-yang-tepat
-https://gamebrott.com/8-perbedaan-ram-ddr4-dan-ddr5
+https://www.idntimes.com/tech/gadget/ram-macbook-c1c2-01-r14pk-q7ym2z
 
 # link pengganti - CPU / Prosesor (9)
-https://techno.viva.co.id/gadget/7920-dilema-laptop-intel-vs-amd-panduan-memilih-prosesor-sesuai-kebutuhan-kamu
 https://gadget.viva.co.id/tech/53948-intel-core-ultra-9-4970k-bfc-muncul-di-geekbench-siap-jegal-dominasi-amd-ryzen-x3d
 https://www.medcom.id/teknologi/news-teknologi/aNrj8LgN-alasan-laptop-dengan-intel-core-ultra-200h-series-punya-performa-terbaik
 https://www.erablue.id/blog/daftar-prosesor-laptop-terbaik-1569703
@@ -17,3 +42,4 @@ https://www.hp.com/id-id/tech-takes/components/explainer/what-is-processor-speed
 https://www.hp.com/id-en/shop/tech-takes/post/intel-processor-guide
 https://aws.amazon.com/id/what-is/cpu/
 https://eraspace.com/artikel/post/jenis-jenis-prosesor-intel-berdasarkan-tingkatan-dan-kemampuannya
+https://www.hp.com/id-en/shop/tech-takes/post/ai-laptop-processor-comparison-snapdragon-ryzen-intel
