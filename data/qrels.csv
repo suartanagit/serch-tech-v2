@@ -1,146 +1,157 @@
 query_id,doc_id,title,relevance
-Q01,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q01,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q01,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q01,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q01,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q01,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q01,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q01,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q01,D006,"Mengenal CPU: Pengertian, Fungsi, dan Cara Kerjanya di Komputer",
-Q02,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q02,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q02,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q02,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q02,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",
-Q02,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",
-Q02,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q02,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",
-Q02,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q02,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q02,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q03,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q03,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q03,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q03,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q03,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q03,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q03,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q03,D006,"Mengenal CPU: Pengertian, Fungsi, dan Cara Kerjanya di Komputer",
-Q03,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q03,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q03,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q04,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q04,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q04,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q04,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q04,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q04,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q04,D006,"Mengenal CPU: Pengertian, Fungsi, dan Cara Kerjanya di Komputer",
-Q04,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q04,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q04,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q04,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q05,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q05,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q05,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q05,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q05,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q05,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q05,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q05,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q05,D006,"Mengenal CPU: Pengertian, Fungsi, dan Cara Kerjanya di Komputer",
-Q05,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q06,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q06,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q06,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q06,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q06,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q06,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",
-Q06,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q06,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q06,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q06,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q07,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q07,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q07,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q07,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",
-Q07,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q07,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q07,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",
-Q07,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q07,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",
-Q07,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q08,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q08,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q08,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q08,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q08,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q08,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q08,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q08,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q08,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q08,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q09,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q09,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q09,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q09,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q09,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q09,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q09,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q09,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q09,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",
-Q09,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q10,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q10,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q10,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q10,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q10,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q10,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q10,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q10,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q10,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q10,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q11,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q11,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q11,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q11,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q11,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q11,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q11,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q11,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q11,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q11,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",
-Q12,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q12,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",
-Q12,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",
-Q12,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q12,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",
-Q12,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q12,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q12,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q12,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q12,D006,"Mengenal CPU: Pengertian, Fungsi, dan Cara Kerjanya di Komputer",
-Q12,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q14,D002,Pahami Fungsi RAM pada Komputer dan Laptop,
-Q14,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q14,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q14,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q14,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,
-Q14,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",
-Q14,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",
-Q14,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q14,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",
-Q14,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q14,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q15,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,
-Q15,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",
-Q15,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",
-Q15,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",
-Q15,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",
-Q15,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,
-Q15,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",
-Q15,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,
-Q15,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",
-Q15,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",
-Q15,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",
+Q01,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",2
+Q01,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",1
+Q01,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
+Q01,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
+Q01,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
+Q01,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
+Q01,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
+Q01,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
+Q01,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
+Q01,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q01,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
+Q02,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
+Q02,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
+Q02,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
+Q02,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
+Q02,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
+Q02,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
+Q02,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q02,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
+Q02,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
+Q02,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
+Q02,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",2
+Q02,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",0
+Q03,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",1
+Q03,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
+Q03,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
+Q03,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q03,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q03,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q03,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",0
+Q03,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",1
+Q03,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",2
+Q03,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
+Q03,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
+Q04,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
+Q04,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q04,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q04,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q04,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,2
+Q04,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,0
+Q04,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
+Q04,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
+Q04,D023,Alasan Laptop dengan Intel Core Ultra 200H Series Punya Performa Terbaik,1
+Q04,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
+Q04,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",0
+Q04,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
+Q05,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",2
+Q05,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",1
+Q05,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
+Q05,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
+Q05,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
+Q05,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
+Q05,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
+Q05,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
+Q05,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
+Q05,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q05,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
+Q06,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",2
+Q06,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,0
+Q06,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
+Q06,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",2
+Q06,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",2
+Q06,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",1
+Q06,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
+Q06,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",0
+Q06,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",0
+Q06,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,1
+Q06,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
+Q07,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
+Q07,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
+Q07,D002,Pahami Fungsi RAM pada Komputer dan Laptop,0
+Q07,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
+Q07,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,1
+Q07,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
+Q07,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
+Q07,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
+Q07,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
+Q07,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,1
+Q08,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
+Q08,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",0
+Q08,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
+Q08,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
+Q08,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",1
+Q08,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
+Q08,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
+Q08,D023,Alasan Laptop dengan Intel Core Ultra 200H Series Punya Performa Terbaik,1
+Q08,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,0
+Q08,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
+Q08,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
+Q08,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
+Q08,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",0
+Q09,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
+Q09,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",2
+Q09,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q09,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q09,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q09,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
+Q09,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
+Q09,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",1
+Q09,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
+Q09,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
+Q09,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",2
+Q10,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
+Q10,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
+Q10,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",0
+Q10,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
+Q10,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
+Q10,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q10,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
+Q10,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,0
+Q10,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",0
+Q10,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q10,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
+Q11,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",2
+Q11,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,0
+Q11,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
+Q11,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,0
+Q11,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
+Q11,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,1
+Q11,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q11,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q11,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
+Q11,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
+Q11,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,1
+Q12,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
+Q12,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
+Q12,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",2
+Q12,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",0
+Q12,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q12,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q12,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
+Q12,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
+Q12,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
+Q12,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
+Q12,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",2
+Q14,D002,Pahami Fungsi RAM pada Komputer dan Laptop,0
+Q14,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
+Q14,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
+Q14,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
+Q14,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
+Q14,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
+Q14,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
+Q14,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q14,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
+Q14,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
+Q14,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
+Q15,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
+Q15,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
+Q15,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
+Q15,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
+Q15,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
+Q15,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
+Q15,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
+Q15,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
+Q15,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
+Q15,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0

@@ -1,3 +1,39 @@
 query_id,query,type,model,p_at_5,ndcg_at_5,time_ms
-RATA-RATA,,SEMUA,tfidf,0.000000,0.000000,0.000000
-RATA-RATA,,SEMUA,bm25,0.000000,0.000000,0.000000
+Q01,ram ddr5,pendek,tfidf,1.000000,1.000000,15.736700
+Q01,ram ddr5,pendek,bm25,1.000000,1.000000,0.045600
+Q02,gpu,pendek,tfidf,1.000000,0.893287,5.557000
+Q02,gpu,pendek,bm25,1.000000,0.989141,0.035600
+Q03,prosesor gaming,pendek,tfidf,1.000000,0.595834,155.370500
+Q03,prosesor gaming,pendek,bm25,0.800000,0.763802,0.286900
+Q04,core cpu,pendek,tfidf,1.000000,0.752187,151.163900
+Q04,core cpu,pendek,bm25,1.000000,0.769899,0.096700
+Q05,kecepatan RAM DDR4 3200 MHz,spesifik,tfidf,1.000000,1.000000,8.223300
+Q05,kecepatan RAM DDR4 3200 MHz,spesifik,bm25,1.000000,1.000000,0.059100
+Q06,jumlah core Ryzen 5,spesifik,tfidf,0.800000,0.825565,154.176300
+Q06,jumlah core Ryzen 5,spesifik,bm25,0.800000,0.801579,0.148100
+Q07,VRAM kartu grafis RTX 4060,spesifik,tfidf,0.800000,0.830420,151.569300
+Q07,VRAM kartu grafis RTX 4060,spesifik,bm25,0.800000,0.853932,0.050500
+Q08,kapasitas RAM laptop Intel Core,spesifik,tfidf,0.800000,0.786014,1.403200
+Q08,kapasitas RAM laptop Intel Core,spesifik,bm25,0.600000,0.684352,0.113100
+Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,tfidf,0.400000,0.465804,0.450300
+Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,bm25,1.000000,0.957835,0.092600
+Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,tfidf,0.600000,0.367292,170.036500
+Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,bm25,0.600000,0.390157,0.077900
+Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,tfidf,0.400000,0.707291,0.489600
+Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,bm25,0.600000,0.771458,0.112700
+Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,tfidf,0.600000,0.504150,198.532100
+Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,bm25,0.600000,0.546315,0.072800
+Q14,vram gpu,sulit,tfidf,0.800000,0.635689,0.064100
+Q14,vram gpu,sulit,bm25,0.800000,0.686875,0.051400
+Q15,kartu grafis rysen 5,sulit,tfidf,0.800000,0.737489,172.452000
+Q15,kartu grafis rysen 5,sulit,bm25,0.800000,0.474731,0.063000
+RATA-RATA,,SEMUA,tfidf,0.785714,0.721501,84.658914
+RATA-RATA,,SEMUA,bm25,0.814286,0.763577,0.093286
+RATA-RATA-TIPE,,bahasa_alami,tfidf,0.500000,0.511134,92.377125
+RATA-RATA-TIPE,,bahasa_alami,bm25,0.700000,0.666441,0.089000
+RATA-RATA-TIPE,,pendek,tfidf,1.000000,0.810327,81.957025
+RATA-RATA-TIPE,,pendek,bm25,0.950000,0.880710,0.116200
+RATA-RATA-TIPE,,spesifik,tfidf,0.850000,0.860500,78.843025
+RATA-RATA-TIPE,,spesifik,bm25,0.800000,0.834966,0.092700
+RATA-RATA-TIPE,,sulit,tfidf,0.800000,0.686589,86.258050
+RATA-RATA-TIPE,,sulit,bm25,0.800000,0.580803,0.057200

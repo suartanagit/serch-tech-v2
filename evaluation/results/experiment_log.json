@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-13T09:22:53+08:00",
-  "git_commit": "tidak tersedia",
+  "timestamp": "2026-12-13T20:38:05+08:00",
+  "git_commit": "3671df8",
   "DATASET_VERSION": "v1",
-  "jumlah_dokumen": 18,
-  "md5_documents_json": "f9215852ce8b7a404510ee1730b7dad6",
+  "jumlah_dokumen": 30,
+  "md5_documents_json": "6a23c39f26096dfb95b195c918f9c8a8",
   "preprocessing": {
     "case_folding": true,
     "token_regex": "[a-z0-9]+",
@@ -19,15 +19,296 @@
   },
   "rata_rata_metrik_per_model": {
     "tfidf": {
-      "p_at_5": 0.0,
-      "ndcg_at_5": 0.0,
-      "time_ms": 0.0
+      "p_at_5": 0.7857142857142857,
+      "ndcg_at_5": 0.7215014124129692,
+      "time_ms": 84.65891428724197
     },
     "bm25": {
-      "p_at_5": 0.0,
-      "ndcg_at_5": 0.0,
-      "time_ms": 0.0
+      "p_at_5": 0.8142857142857143,
+      "ndcg_at_5": 0.7635767875125022,
+      "time_ms": 0.09328571364416607
     }
   },
-  "hasil_per_query": {}
+  "hasil_per_query": {
+    "Q01": {
+      "query": "ram ddr5",
+      "type": "pendek",
+      "top_5": {
+        "tfidf": [
+          "D020",
+          "D019",
+          "D002",
+          "D001",
+          "D003"
+        ],
+        "bm25": [
+          "D020",
+          "D019",
+          "D005",
+          "D004",
+          "D001"
+        ]
+      }
+    },
+    "Q02": {
+      "query": "gpu",
+      "type": "pendek",
+      "top_5": {
+        "tfidf": [
+          "D012",
+          "D011",
+          "D014",
+          "D013",
+          "D018"
+        ],
+        "bm25": [
+          "D012",
+          "D014",
+          "D011",
+          "D013",
+          "D015"
+        ]
+      }
+    },
+    "Q03": {
+      "query": "prosesor gaming",
+      "type": "pendek",
+      "top_5": {
+        "tfidf": [
+          "D009",
+          "D010",
+          "D007",
+          "D026",
+          "D027"
+        ],
+        "bm25": [
+          "D010",
+          "D024",
+          "D009",
+          "D019",
+          "D029"
+        ]
+      }
+    },
+    "Q04": {
+      "query": "core cpu",
+      "type": "pendek",
+      "top_5": {
+        "tfidf": [
+          "D008",
+          "D026",
+          "D027",
+          "D030",
+          "D028"
+        ],
+        "bm25": [
+          "D026",
+          "D027",
+          "D030",
+          "D028",
+          "D024"
+        ]
+      }
+    },
+    "Q05": {
+      "query": "kecepatan RAM DDR4 3200 MHz",
+      "type": "spesifik",
+      "top_5": {
+        "tfidf": [
+          "D020",
+          "D019",
+          "D005",
+          "D001",
+          "D003"
+        ],
+        "bm25": [
+          "D020",
+          "D019",
+          "D005",
+          "D001",
+          "D003"
+        ]
+      }
+    },
+    "Q06": {
+      "query": "jumlah core Ryzen 5",
+      "type": "spesifik",
+      "top_5": {
+        "tfidf": [
+          "D008",
+          "D014",
+          "D007",
+          "D024",
+          "D009"
+        ],
+        "bm25": [
+          "D024",
+          "D008",
+          "D007",
+          "D014",
+          "D022"
+        ]
+      }
+    },
+    "Q07": {
+      "query": "VRAM kartu grafis RTX 4060",
+      "type": "spesifik",
+      "top_5": {
+        "tfidf": [
+          "D015",
+          "D013",
+          "D002",
+          "D016",
+          "D012"
+        ],
+        "bm25": [
+          "D015",
+          "D013",
+          "D016",
+          "D002",
+          "D017"
+        ]
+      }
+    },
+    "Q08": {
+      "query": "kapasitas RAM laptop Intel Core",
+      "type": "spesifik",
+      "top_5": {
+        "tfidf": [
+          "D008",
+          "D022",
+          "D001",
+          "D004",
+          "D020"
+        ],
+        "bm25": [
+          "D008",
+          "D007",
+          "D022",
+          "D029",
+          "D004"
+        ]
+      }
+    },
+    "Q09": {
+      "query": "berapa kapasitas RAM yang cukup untuk gaming",
+      "type": "bahasa_alami",
+      "top_5": {
+        "tfidf": [
+          "D001",
+          "D021",
+          "D026",
+          "D027",
+          "D030"
+        ],
+        "bm25": [
+          "D021",
+          "D001",
+          "D019",
+          "D005",
+          "D004"
+        ]
+      }
+    },
+    "Q10": {
+      "query": "bagaimana cara memilih GPU untuk laptop editing video",
+      "type": "bahasa_alami",
+      "top_5": {
+        "tfidf": [
+          "D011",
+          "D019",
+          "D021",
+          "D013",
+          "D024"
+        ],
+        "bm25": [
+          "D011",
+          "D019",
+          "D013",
+          "D024",
+          "D021"
+        ]
+      }
+    },
+    "Q11": {
+      "query": "prosesor apa yang cocok untuk desain grafis",
+      "type": "bahasa_alami",
+      "top_5": {
+        "tfidf": [
+          "D008",
+          "D012",
+          "D011",
+          "D001",
+          "D013"
+        ],
+        "bm25": [
+          "D008",
+          "D013",
+          "D019",
+          "D026",
+          "D027"
+        ]
+      }
+    },
+    "Q12": {
+      "query": "kapan sebaiknya pengguna melakukan upgrade RAM",
+      "type": "bahasa_alami",
+      "top_5": {
+        "tfidf": [
+          "D008",
+          "D004",
+          "D019",
+          "D009",
+          "D026"
+        ],
+        "bm25": [
+          "D008",
+          "D019",
+          "D004",
+          "D026",
+          "D027"
+        ]
+      }
+    },
+    "Q14": {
+      "query": "vram gpu",
+      "type": "sulit",
+      "top_5": {
+        "tfidf": [
+          "D002",
+          "D013",
+          "D012",
+          "D011",
+          "D014"
+        ],
+        "bm25": [
+          "D013",
+          "D002",
+          "D012",
+          "D014",
+          "D011"
+        ]
+      }
+    },
+    "Q15": {
+      "query": "kartu grafis rysen 5",
+      "type": "sulit",
+      "top_5": {
+        "tfidf": [
+          "D012",
+          "D003",
+          "D014",
+          "D016",
+          "D013"
+        ],
+        "bm25": [
+          "D013",
+          "D016",
+          "D015",
+          "D014",
+          "D003"
+        ]
+      }
+    }
+  }
 }
