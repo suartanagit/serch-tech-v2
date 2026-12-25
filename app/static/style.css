@@ -1,8 +1,5 @@
 :root {
-    --color-blue: #4285f4;
-    --color-red: #ea4335;
-    --color-yellow: #fbbc05;
-    --color-green: #34a853;
+    --color-blue: #0036ad;
     --color-text: #202124;
     --color-muted: #70757a;
     --color-border: #dfe1e5;
@@ -48,10 +45,8 @@ body {
     font-weight: 600;
 }
 
-.logo-blue { color: var(--color-blue); }
-.logo-red { color: var(--color-red); }
-.logo-yellow { color: var(--color-yellow); }
-.logo-green { color: var(--color-green); }
+.logo-search { color: #000000; }
+.logo-tech { color: var(--color-blue); }
 
 .search-form {
     display: flex;
@@ -69,7 +64,7 @@ body {
     display: flex;
     align-items: center;
     border: 1px solid var(--color-border);
-    border-radius: 24px;
+    border-radius: 10px;
     background: var(--color-background);
     transition: box-shadow 150ms ease, border-color 150ms ease;
 }
@@ -121,7 +116,7 @@ body {
 .search-button {
     height: 36px;
     border: 1px solid transparent;
-    border-radius: 4px;
+    border-radius: 6px;
     padding: 0 16px;
     color: #3c4043;
     background: var(--color-button);
@@ -197,15 +192,15 @@ body {
 .model-select {
     height: 38px;
     border: 1px solid var(--color-border);
-    border-radius: 18px;
+    border-radius: 8px;
     padding: 0 12px;
     color: var(--color-text);
     background: var(--color-background);
 }
 
 .results-main {
-    width: min(740px, calc(100% - 40px));
-    margin: 16px 0 60px 132px;
+    width: min(1000px, calc(100% - 48px));
+    margin: 16px auto 60px;
 }
 
 .search-stats {
@@ -221,7 +216,7 @@ body {
 }
 
 .result-item {
-    max-width: 650px;
+    max-width: none;
 }
 
 .result-url {
@@ -282,14 +277,14 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    max-width: 650px;
+    max-width: none;
     margin-top: 36px;
 }
 
 .page-button {
     min-width: 100px;
     border: 1px solid var(--color-border);
-    border-radius: 18px;
+    border-radius: 8px;
     padding: 8px 12px;
     color: var(--color-blue);
     text-align: center;
@@ -314,7 +309,7 @@ body {
 
 @media (max-width: 900px) {
     .results-main {
-        margin-left: 28px;
+        width: calc(100% - 40px);
     }
 }
 
