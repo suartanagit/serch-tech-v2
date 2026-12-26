@@ -185,6 +185,16 @@ def load_existing_raw_html() -> dict[str, str]:
     return raw_html
 
 
+def save_raw_html(doc_id: str, html: str) -> Optional[str]:
+    """Menyimpan HTML mentah dan mengembalikan pesan jika penyimpanan gagal."""
+    try:
+        raw_file = config.RAW_DIR / f"{doc_id}.html"
+        raw_file.write_text(html, encoding="utf-8")
+        return None
+    except Exception as error:
+        return f"Gagal menyimpan HTML mentah: {error}"
+
+
 def main() -> None:
     """Menjalankan proses crawler dari awal sampai penyimpanan dokumen dan log."""
     config.RAW_DIR.mkdir(parents=True, exist_ok=True)
@@ -221,12 +231,28 @@ def main() -> None:
 
             category = document["metadata"].get("category", "Lainnya")
             category_counts[category] += 1
-            log_lines.append(f"{url} | BERHASIL | dipakai dari cache, kategori {category}, dokumen {new_doc_id}")
 
             old_doc_id = cached_document.get("doc_id")
+            raw_error: Optional[str] = None
             if old_doc_id in existing_raw_html:
-                raw_file = config.RAW_DIR / f"{new_doc_id}.html"
-                raw_file.write_text(existing_raw_html[old_doc_id], encoding="utf-8")
+                raw_error = save_raw_html(new_doc_id, existing_raw_html[old_doc_id])
+            else:
+                allowed, reason = can_fetch(url, robots_cache)
+                if allowed:
+                    cached_html, fetch_error = fetch_page(url)
+                    if cached_html is not None:
+                        raw_error = save_raw_html(new_doc_id, cached_html)
+                    else:
+                        raw_error = fetch_error or "HTML mentah tidak berhasil diunduh"
+                else:
+                    raw_error = reason
+
+            log_detail = (
+                f"{url} | BERHASIL | dipakai dari cache, kategori {category}, dokumen {new_doc_id}"
+            )
+            if raw_error:
+                log_detail += f" | RAW GAGAL | {raw_error}"
+            log_lines.append(log_detail)
 
             print_progress(url_number, len(urls), "BERHASIL-DARI-CACHE", f"kategori {category}, dokumen {new_doc_id}")
             continue
@@ -287,9 +313,13 @@ def main() -> None:
                 "content_length": len(content),
             },
         }
+        raw_error = save_raw_html(document["doc_id"], html or "")
         documents.append(document)
         category_counts[category] += 1
-        log_lines.append(f"{url} | BERHASIL | kategori {category}, dokumen D{len(documents):03d}")
+        log_detail = f"{url} | BERHASIL | kategori {category}, dokumen {document['doc_id']}"
+        if raw_error:
+            log_detail += f" | RAW GAGAL | {raw_error}"
+        log_lines.append(log_detail)
         print_progress(
             url_number,
             len(urls),
