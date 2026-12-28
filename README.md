@@ -76,11 +76,16 @@ pip install -r requirements.txt
 ## Urutan Menjalankan
 
 1. Isi `data/urls.txt` dengan 30 URL dokumen asli, satu URL per baris.
-2. Jalankan crawler:
+2. Jalankan crawler(pilih crawler dari url.txt menggunakan `src.crawler` atau menggunakan wiki API `wiki.py` ):
 
 ```powershell
 python -m src.crawler
 ```
+atau menggunakan API dari wikipedia
+```
+python -m src.wiki
+```
+
 
 3. Bangun indeks:
 

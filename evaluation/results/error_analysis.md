@@ -1,83 +1,103 @@
-# Analisis Kesalahan SearchTech
+# Analisis Kesalahan
 
-Kriteria query gagal: P@5 kurang dari 0,4 atau nDCG@5 kurang dari 0,5 pada salah satu model. Ditambah Q13 yang tidak menghasilkan dokumen sama sekali.
-Sumber data: `metrics_table.csv`, `experiment_log.json` (commit 3671df8, dataset v1), dan `qrels.csv`. Angka relevansi: 2 = sangat relevan, 1 = relevan sebagian, 0 = tidak relevan, "-" = tidak ada di qrels (dianggap 0).
+Dataset: 500 dokumen, 15 query, 187 pasangan qrels, k = 5. Query dimasukkan bila P@5 < 0,4 atau nDCG@5 < 0,5 pada salah satu model: Q05, Q09, Q11, Q12, dan Q15. Penyebab yang ditulis adalah dugaan dari lima hasil teratas.
 
-Catatan penting: D026, D027, dan D030 berisi teks identik (halaman HP "Apa itu Kecepatan Prosesor dan Seberapa Penting?").
 
-Query gagal: **Q09** (TF-IDF), **Q10** (kedua model), **Q13** (tanpa hasil), **Q15** (BM25).
+## Q05 - kecepatan RAM DDR4 3200 MHz
+- Tipe: spesifik
+
+### TFIDF (P@5=0.600, nDCG@5=0.572)
+1. D106 - relevansi 0 - Intel Xeon - Dempsey
+2. D155 - relevansi 2 - Memori akses acak - DRAM (Dynamic RAM)
+3. D395 - relevansi 1 - DDR5 SDRAM - Pengantar
+4. D499 - relevansi 0 - Athlon 64 - Latar belakang
+5. D272 - relevansi 2 - DDR - Karakteristik fisik dan kelistrikan
+
+### BM25 (P@5=0.400, nDCG@5=0.256)
+1. D106 - relevansi 0 - Intel Xeon - Dempsey
+2. D419 - relevansi 0 - X68000 - Pengantar
+3. D109 - relevansi 0 - Windows Vista - Kebutuhan perangkat keras
+4. D158 - relevansi 1 - Memori akses acak - Kemasan dan faktor bentuk modul
+5. D155 - relevansi 2 - Memori akses acak - DRAM (Dynamic RAM)
+
+Dugaan penyebab: Hasil teratas hanya cocok pada sebagian kata query dan tidak membahas kecepatan RAM DDR4. Token `3200` hanya ada di 3 dokumen dan `ddr4` di 4 dokumen.
+
 
 ## Q09 - berapa kapasitas RAM yang cukup untuk gaming
 - Tipe: bahasa_alami
 
-### TFIDF (P@5=0,400, nDCG@5=0,466)
-1. D001 - relevansi 1 - Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya
-2. D021 - relevansi 2 - 8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli
-3. D026 - relevansi 0 - Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia
-4. D027 - relevansi 0 - Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia
-5. D030 - relevansi 0 - Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia
+### TFIDF (P@5=0.200, nDCG@5=0.101)
+1. D298 - relevansi 0 - Unit pemroses grafis - Pemrosesan grafis hybrid
+2. D126 - relevansi 0 - Task Manager (Windows) - Performa
+3. D418 - relevansi 1 - IPhone 16 Pro - Hardware
+4. D020 - relevansi 0 - Sistem operasi - Prosesor
+5. D175 - relevansi 0 - NVIDIA - Pengantar
 
-### BM25 (P@5=1,000, nDCG@5=0,958)
-1. D021 - relevansi 2 - 8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli
-2. D001 - relevansi 1 - Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya
-3. D019 - relevansi 2 - Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel
-4. D005 - relevansi 1 - RAM: Pengertian, Fungsi, Struktur dan Jenisnya
-5. D004 - relevansi 1 - RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com
+### BM25 (P@5=0.400, nDCG@5=0.381)
+1. D298 - relevansi 0 - Unit pemroses grafis - Pemrosesan grafis hybrid
+2. D277 - relevansi 0 - Tablet Android Vizio - Vizio's Windows 8 tablet
+3. D160 - relevansi 2 - Memori akses acak - Pemanfaatan fungsional khusus
+4. D463 - relevansi 0 - MS-DOS - MS-DOS versi 3.xx
+5. D418 - relevansi 1 - IPhone 16 Pro - Hardware
 
-Dugaan penyebab (TF-IDF): posisi 3 sampai 5 diisi D026, D027, dan D030, yaitu tiga salinan identik halaman HP tentang kecepatan prosesor yang semuanya bernilai 0. Halaman itu memuat kata "berapa" 7 kali dan "gaming" 3 kali, tetapi "ram" hanya 1 kali. Kata "berapa" hanya muncul di 6 dokumen sehingga idf-nya tinggi, dan itu cukup untuk mengangkat halaman tersebut. BM25 lolos (P@5 = 1,000) karena menekan dokumen panjang (D026 = 1.619 token) lewat normalisasi panjang dan lebih menghargai "ram" yang sering muncul di dokumen RAM (mis. D001: 49 kali). Penyebab utama: kata tanya umum bernilai idf tinggi, diperparah dokumen duplikat yang memenuhi tiga slot.
+Dugaan penyebab: D298 (pemrosesan grafis hybrid) berada di posisi 1 pada kedua model meski tidak relevan. Diduga kata umum seperti "berapa" dan "cukup" ikut memengaruhi skor.
 
-## Q10 - bagaimana cara memilih GPU untuk laptop editing video
+
+## Q11 - prosesor apa yang cocok untuk desain grafis
 - Tipe: bahasa_alami
 
-### TFIDF (P@5=0,600, nDCG@5=0,367)
-1. D011 - relevansi 1 - Mengenal GPU dan Perkembanganya dalam Dunia Komputer
-2. D019 - relevansi 0 - Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel
-3. D021 - relevansi 0 - 8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli
-4. D013 - relevansi 1 - Apa itu VGA? Pengertian, Fungsi dan Jenisnya
-5. D024 - relevansi 1 - 20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id
+### TFIDF (P@5=0.600, nDCG@5=0.358)
+1. D407 - relevansi 0 - Pencatu daya komputer - Faktor bentuk lainnya
+2. D498 - relevansi 1 - Athlon 64 - Pengantar
+3. D242 - relevansi 0 - Socket-2 - Pengantar
+4. D023 - relevansi 1 - Arsitektur ARM - Pengantar
+5. D118 - relevansi 2 - Desain prosesor - Pengantar
 
-### BM25 (P@5=0,600, nDCG@5=0,390)
-1. D011 - relevansi 1 - Mengenal GPU dan Perkembanganya dalam Dunia Komputer
-2. D019 - relevansi 0 - Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel
-3. D013 - relevansi 1 - Apa itu VGA? Pengertian, Fungsi dan Jenisnya
-4. D024 - relevansi 1 - 20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id
-5. D021 - relevansi 0 - 8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli
+### BM25 (P@5=0.600, nDCG@5=0.626)
+1. D118 - relevansi 2 - Desain prosesor - Pengantar
+2. D407 - relevansi 0 - Pencatu daya komputer - Faktor bentuk lainnya
+3. D023 - relevansi 1 - Arsitektur ARM - Pengantar
+4. D339 - relevansi 0 - VGA - Pengantar
+5. D024 - relevansi 1 - Arsitektur ARM - Sejarah
 
-Dugaan penyebab (kedua model): hanya satu dokumen bernilai 2 (D012, penjelasan umum GPU) dan dokumen itu tidak masuk lima teratas kedua model. Kata umum pada query ("cara", "pilih", "laptop", "video") sangat sering muncul di D019 (tips memilih RAM: "cara" 13 kali, "pilih" 17 kali) dan D021 (RAM MacBook), sehingga dua dokumen RAM bernilai 0 naik ke lima teratas. D012 tidak memuat "cara", "pilih", maupun "editing", walaupun membahas GPU ("gpu" 46 kali). Penyebab utama: query bahasa alami dengan banyak kata umum yang tidak dibuang oleh stopword Sastrawi ("bagaimana", "cara"), ditambah koleksi yang tampaknya tidak memiliki dokumen khusus tentang memilih GPU untuk editing video.
+Dugaan penyebab: D407 (faktor bentuk catu daya) tidak relevan tetapi berada di posisi teratas TF-IDF. BM25 lebih baik karena menaruh D118 (desain prosesor, nilai 2) di posisi 1.
 
-## Q13 - prosessor
-- Tipe: sulit
 
-### TFIDF (tidak ada hasil)
-- Tidak ada hasil
+## Q12 - kapan sebaiknya pengguna melakukan upgrade RAM
+- Tipe: bahasa_alami
 
-### BM25 (tidak ada hasil)
-- Tidak ada hasil
+### TFIDF (P@5=0.200, nDCG@5=0.161)
+1. D139 - relevansi 1 - Kartu grafis - Grafis khusus vs terintegrasi
+2. D268 - relevansi 0 - Socket-6 - Pengantar
+3. D245 - relevansi 0 - RISC - RISC dan MIPS
+4. D281 - relevansi 0 - Samsung Galaxy A10 - Pengantar
+5. D129 - relevansi 0 - Sejarah Microsoft Windows - Kesuksesan dengan Windows 3.0
 
-Dugaan penyebab: token hasil preprocessing "prosessor" tidak ada di kosakata (document frequency = 0), sedangkan ejaan benar "prosesor" muncul di 19 dokumen. Stemming Sastrawi tidak memperbaiki salah ketik dan sistem belum memiliki koreksi ejaan atau pencocokan fuzzy. Karena tidak ada hasil, pooling qrels kosong dan query ini tidak ikut dihitung pada rata-rata (evaluasi memakai 14 query). Penyebab utama: salah ketik pada query dengan pencocokan kata yang eksak.
+### BM25 (P@5=0.400, nDCG@5=0.403)
+1. D139 - relevansi 1 - Kartu grafis - Grafis khusus vs terintegrasi
+2. D268 - relevansi 0 - Socket-6 - Pengantar
+3. D160 - relevansi 2 - Memori akses acak - Pemanfaatan fungsional khusus
+4. D245 - relevansi 0 - RISC - RISC dan MIPS
+5. D281 - relevansi 0 - Samsung Galaxy A10 - Pengantar
+
+Dugaan penyebab: Sebagian besar hasil teratas tidak membahas upgrade RAM. Kata umum seperti "guna" (344 dokumen) kurang membedakan dokumen.
+
 
 ## Q15 - kartu grafis rysen 5
 - Tipe: sulit
 
-### TFIDF (P@5=0,800, nDCG@5=0,737)
-1. D012 - relevansi 2 - Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support
-2. D003 - relevansi 0 - Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya
-3. D014 - relevansi 2 - Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id
-4. D016 - relevansi 1 - AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu
-5. D013 - relevansi 1 - Apa itu VGA? Pengertian, Fungsi dan Jenisnya
+### TFIDF (P@5=0.800, nDCG@5=0.808)
+1. D143 - relevansi 2 - Kartu grafis - Unit Pemrosesan Grafik
+2. D137 - relevansi 2 - Kartu grafis - Pengantar
+3. D298 - relevansi 1 - Unit pemroses grafis - Pemrosesan grafis hybrid
+4. D145 - relevansi 1 - Kartu grafis - Video BIOS
+5. D179 - relevansi 0 - NVIDIA - Kontroversi driver web Apple/Nvidia
 
-### BM25 (P@5=0,800, nDCG@5=0,475)
-1. D013 - relevansi 1 - Apa itu VGA? Pengertian, Fungsi dan Jenisnya
-2. D016 - relevansi 1 - AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu
-3. D015 - relevansi 1 - Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id
-4. D014 - relevansi 2 - Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id
-5. D003 - relevansi 0 - Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya
+### BM25 (P@5=0.800, nDCG@5=0.441)
+1. D142 - relevansi 1 - Kartu grafis - Industri
+2. D179 - relevansi 0 - NVIDIA - Kontroversi driver web Apple/Nvidia
+3. D108 - relevansi 1 - Windows Vista - Antarmuka grafis
+4. D137 - relevansi 2 - Kartu grafis - Pengantar
+5. D002 - relevansi 1 - AMD - Sejarah
 
-Dugaan penyebab (BM25): "rysen" (seharusnya "ryzen") tidak ada di kosakata dan diabaikan, sehingga pencarian bertumpu pada "kartu", "grafis", dan "5". Penilai memberi nilai 2 pada tiga penjelasan umum GPU (D012, D014, D011), sedangkan BM25 menaikkan dokumen GPU panjang D013 dan D015 (1.221 dan 1.324 token, bernilai 1) di atas D014. TF-IDF dengan cosine similarity menempatkan D012 dan D014 di posisi 1 dan 3 sehingga nDCG-nya lebih tinggi (0,737 vs 0,475), meskipun P@5 keduanya sama (0,800). Maksud query juga ambigu (kartu grafis terintegrasi pada Ryzen 5 atau kartu grafis terpisah). Penyebab utama: salah ketik pada istilah kunci dan perbedaan perlakuan dokumen panjang oleh kedua model.
-
-## Ringkasan penyebab
-
-1. Dokumen duplikat (D026, D027, D030) mengisi beberapa slot ranking dan memengaruhi Q09 dan Q03.
-2. Salah ketik (Q13, Q15): kosakata hanya mencocokkan kata eksak, tanpa koreksi ejaan.
-3. Kata umum pada query bahasa alami (Q09, Q10): kata seperti "berapa", "cara", dan "pilih" mengangkat dokumen yang topiknya berbeda.
-4. Isi koleksi: sedikit dokumen yang memuat angka spesifikasi ("ddr5" di 2 dokumen, "4060" di 1 dokumen, "3200" tidak ada), dan beberapa dokumen berisi banyak teks navigasi situs (D011 hanya 157 token, D023 hanya 99 token).
+Dugaan penyebab: "rysen" (seharusnya "ryzen") tidak ada di kosakata sehingga diabaikan; hasil hanya mengandalkan kata "kartu", "grafis", dan "5". BM25 menaruh dokumen bernilai 2 (D137) baru di posisi 4.

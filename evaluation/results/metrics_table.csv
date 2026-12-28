@@ -1,39 +1,41 @@
 query_id,query,type,model,p_at_5,ndcg_at_5,time_ms
-Q01,ram ddr5,pendek,tfidf,1.000000,1.000000,15.736700
-Q01,ram ddr5,pendek,bm25,1.000000,1.000000,0.045600
-Q02,gpu,pendek,tfidf,1.000000,0.893287,5.557000
-Q02,gpu,pendek,bm25,1.000000,0.989141,0.035600
-Q03,prosesor gaming,pendek,tfidf,1.000000,0.595834,155.370500
-Q03,prosesor gaming,pendek,bm25,0.800000,0.763802,0.286900
-Q04,core cpu,pendek,tfidf,1.000000,0.752187,151.163900
-Q04,core cpu,pendek,bm25,1.000000,0.769899,0.096700
-Q05,kecepatan RAM DDR4 3200 MHz,spesifik,tfidf,1.000000,1.000000,8.223300
-Q05,kecepatan RAM DDR4 3200 MHz,spesifik,bm25,1.000000,1.000000,0.059100
-Q06,jumlah core Ryzen 5,spesifik,tfidf,0.800000,0.825565,154.176300
-Q06,jumlah core Ryzen 5,spesifik,bm25,0.800000,0.801579,0.148100
-Q07,VRAM kartu grafis RTX 4060,spesifik,tfidf,0.800000,0.830420,151.569300
-Q07,VRAM kartu grafis RTX 4060,spesifik,bm25,0.800000,0.853932,0.050500
-Q08,kapasitas RAM laptop Intel Core,spesifik,tfidf,0.800000,0.786014,1.403200
-Q08,kapasitas RAM laptop Intel Core,spesifik,bm25,0.600000,0.684352,0.113100
-Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,tfidf,0.400000,0.465804,0.450300
-Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,bm25,1.000000,0.957835,0.092600
-Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,tfidf,0.600000,0.367292,170.036500
-Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,bm25,0.600000,0.390157,0.077900
-Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,tfidf,0.400000,0.707291,0.489600
-Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,bm25,0.600000,0.771458,0.112700
-Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,tfidf,0.600000,0.504150,198.532100
-Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,bm25,0.600000,0.546315,0.072800
-Q14,vram gpu,sulit,tfidf,0.800000,0.635689,0.064100
-Q14,vram gpu,sulit,bm25,0.800000,0.686875,0.051400
-Q15,kartu grafis rysen 5,sulit,tfidf,0.800000,0.737489,172.452000
-Q15,kartu grafis rysen 5,sulit,bm25,0.800000,0.474731,0.063000
-RATA-RATA,,SEMUA,tfidf,0.785714,0.721501,84.658914
-RATA-RATA,,SEMUA,bm25,0.814286,0.763577,0.093286
-RATA-RATA-TIPE,,bahasa_alami,tfidf,0.500000,0.511134,92.377125
-RATA-RATA-TIPE,,bahasa_alami,bm25,0.700000,0.666441,0.089000
-RATA-RATA-TIPE,,pendek,tfidf,1.000000,0.810327,81.957025
-RATA-RATA-TIPE,,pendek,bm25,0.950000,0.880710,0.116200
-RATA-RATA-TIPE,,spesifik,tfidf,0.850000,0.860500,78.843025
-RATA-RATA-TIPE,,spesifik,bm25,0.800000,0.834966,0.092700
-RATA-RATA-TIPE,,sulit,tfidf,0.800000,0.686589,86.258050
-RATA-RATA-TIPE,,sulit,bm25,0.800000,0.580803,0.057200
+Q01,ram ddr5,pendek,tfidf,1.000000,1.000000,23.762100
+Q01,ram ddr5,pendek,bm25,0.800000,0.687762,0.342400
+Q02,gpu,pendek,tfidf,1.000000,0.646910,7.806400
+Q02,gpu,pendek,bm25,1.000000,0.660840,0.256000
+Q03,prosesor gaming,pendek,tfidf,1.000000,1.000000,159.983200
+Q03,prosesor gaming,pendek,bm25,1.000000,1.000000,1.530800
+Q04,core cpu,pendek,tfidf,1.000000,1.000000,148.752700
+Q04,core cpu,pendek,bm25,1.000000,0.857342,0.279300
+Q05,kecepatan RAM DDR4 3200 MHz,spesifik,tfidf,0.600000,0.572168,9.075200
+Q05,kecepatan RAM DDR4 3200 MHz,spesifik,bm25,0.400000,0.256224,0.284300
+Q06,jumlah core Ryzen 5,spesifik,tfidf,0.800000,0.749793,165.899100
+Q06,jumlah core Ryzen 5,spesifik,bm25,0.800000,0.898958,0.458800
+Q07,VRAM kartu grafis RTX 4060,spesifik,tfidf,1.000000,0.865251,162.887200
+Q07,VRAM kartu grafis RTX 4060,spesifik,bm25,1.000000,0.736955,0.247100
+Q08,kapasitas RAM laptop Intel Core,spesifik,tfidf,1.000000,0.595834,1.501800
+Q08,kapasitas RAM laptop Intel Core,spesifik,bm25,1.000000,0.595834,0.351900
+Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,tfidf,0.200000,0.101042,0.509600
+Q09,berapa kapasitas RAM yang cukup untuk gaming,bahasa_alami,bm25,0.400000,0.381301,0.190300
+Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,tfidf,0.800000,0.504440,175.824000
+Q10,bagaimana cara memilih GPU untuk laptop editing video,bahasa_alami,bm25,0.800000,0.811895,0.569900
+Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,tfidf,0.600000,0.357818,1.977400
+Q11,prosesor apa yang cocok untuk desain grafis,bahasa_alami,bm25,0.600000,0.625870,0.486400
+Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,tfidf,0.200000,0.161022,203.446900
+Q12,kapan sebaiknya pengguna melakukan upgrade RAM,bahasa_alami,bm25,0.400000,0.402556,0.494400
+Q13,prosessor,sulit,tfidf,0.400000,1.000000,151.650200
+Q13,prosessor,sulit,bm25,0.400000,1.000000,0.084100
+Q14,vram gpu,sulit,tfidf,0.800000,0.742950,0.178300
+Q14,vram gpu,sulit,bm25,0.800000,0.742950,0.138100
+Q15,kartu grafis rysen 5,sulit,tfidf,0.800000,0.807657,180.324900
+Q15,kartu grafis rysen 5,sulit,bm25,0.800000,0.440880,0.300200
+RATA-RATA,,SEMUA,tfidf,0.746667,0.673659,92.905267
+RATA-RATA,,SEMUA,bm25,0.746667,0.673291,0.400933
+RATA-RATA-TIPE,,bahasa_alami,tfidf,0.450000,0.281080,95.439475
+RATA-RATA-TIPE,,bahasa_alami,bm25,0.550000,0.555405,0.435250
+RATA-RATA-TIPE,,pendek,tfidf,1.000000,0.911728,85.076100
+RATA-RATA-TIPE,,pendek,bm25,0.950000,0.801486,0.602125
+RATA-RATA-TIPE,,spesifik,tfidf,0.850000,0.695762,84.840825
+RATA-RATA-TIPE,,spesifik,bm25,0.800000,0.621993,0.335525
+RATA-RATA-TIPE,,sulit,tfidf,0.666667,0.850202,110.717800
+RATA-RATA-TIPE,,sulit,bm25,0.666667,0.727943,0.174133

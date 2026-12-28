@@ -1,157 +1,188 @@
 query_id,doc_id,title,relevance
-Q01,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",2
-Q01,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",1
-Q01,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
-Q01,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
-Q01,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
-Q01,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
-Q01,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
-Q01,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
-Q01,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
-Q01,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
-Q01,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
-Q02,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
-Q02,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
-Q02,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
-Q02,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
-Q02,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
-Q02,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
-Q02,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
-Q02,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
-Q02,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
-Q02,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
-Q02,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",2
-Q02,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",0
-Q03,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",1
-Q03,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
-Q03,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
-Q03,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q03,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q03,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q03,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",0
-Q03,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",1
-Q03,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",2
-Q03,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
-Q03,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
-Q04,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
-Q04,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q04,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q04,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q04,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,2
-Q04,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,0
-Q04,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
-Q04,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
-Q04,D023,Alasan Laptop dengan Intel Core Ultra 200H Series Punya Performa Terbaik,1
-Q04,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
-Q04,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",0
-Q04,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
-Q05,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",2
-Q05,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",1
-Q05,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
-Q05,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
-Q05,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
-Q05,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
-Q05,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
-Q05,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
-Q05,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
-Q05,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
-Q05,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
-Q06,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",2
-Q06,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,0
-Q06,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
-Q06,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",2
-Q06,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",2
-Q06,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",1
-Q06,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,1
-Q06,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",0
-Q06,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",0
-Q06,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,1
-Q06,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",1
-Q07,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
-Q07,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
-Q07,D002,Pahami Fungsi RAM pada Komputer dan Laptop,0
-Q07,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
-Q07,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,1
-Q07,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
-Q07,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
-Q07,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
-Q07,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
-Q07,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,1
-Q08,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
-Q08,D022,"Intel Core Ultra 9 4970K BFC Muncul di Geekbench, Siap Jegal Dominasi AMD Ryzen X3D",0
-Q08,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
-Q08,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
-Q08,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",1
-Q08,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
-Q08,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",1
-Q08,D023,Alasan Laptop dengan Intel Core Ultra 200H Series Punya Performa Terbaik,1
-Q08,D029,Jenis-jenis Prosesor Intel Berdasarkan Tingkatan dan Kemampuannya,0
-Q08,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
-Q08,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
-Q08,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",1
-Q08,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",0
-Q09,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,1
-Q09,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",2
-Q09,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q09,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q09,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q09,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
-Q09,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
-Q09,D020,"SODIMM DDR4 vs DDR5, Apa Perbedaannya dan Mana yang Cocok untuk Laptop yang Tepat!",1
-Q09,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
-Q09,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
-Q09,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",2
-Q10,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
-Q10,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
-Q10,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",0
-Q10,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
-Q10,D024,"20 Urutan Prosesor Laptop Terbaik 2025, Siap Libas Game AAA! | erablue.id",1
-Q10,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
-Q10,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
-Q10,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,0
-Q10,D010,"5 Perbedaan Intel vs AMD Paling Lengkap, Siapa Juaranya?",0
-Q10,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q10,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
-Q11,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",2
-Q11,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,0
-Q11,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,1
-Q11,D001,Memahami Fungsi RAM Pada Perangkat Komputer dan Cara Kerjanya,0
-Q11,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",0
-Q11,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,1
-Q11,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q11,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q11,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,1
-Q11,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",0
-Q11,D028,Apa itu CPU? - Penjelasan Unit Pemrosesan Pusat - AWS,1
-Q12,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",1
-Q12,D004,"RAM: Fungsi, Cara Kerja, dan Jenis-jenisnya yang Penting Diketahui - merdeka.com",1
-Q12,D019,"Serba-serbi RAM: Fungsi, Cara Kerja, Jenis & Tips Memilihnya | Telkomsel",2
-Q12,D009,"Sebelum Beli, Kenali Dulu Perbedaan Ryzen dan Intel | Telkomsel",0
-Q12,D026,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q12,D027,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q12,D030,Apa itu Kecepatan Prosesor dan Seberapa Penting? | HP® Indonesia,0
-Q12,D002,Pahami Fungsi RAM pada Komputer dan Laptop,1
-Q12,D005,"RAM: Pengertian, Fungsi, Struktur dan Jenisnya",1
-Q12,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",1
-Q12,D021,"8GB, 16GB, atau 32GB? Segini RAM MacBook yang Sebaiknya Dibeli",2
-Q14,D002,Pahami Fungsi RAM pada Komputer dan Laptop,0
-Q14,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
-Q14,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
-Q14,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
-Q14,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
-Q14,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
-Q14,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
-Q14,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
-Q14,D008,"Core i5, Core i7, Ryzen 5 atau Ryzen 7? Ini Cara Memilih Prosesor Laptop untuk Pekerjaan Desain Grafis",0
-Q14,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
-Q14,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
-Q15,D012,Semua tentang unit pemrosesan grafik (GPU) | Microsoft Support,2
-Q15,D003,"Apa itu RAM? Ini Pengertian, Fungsi, dan Jenisnya",0
-Q15,D014,Mengenal Pengertian Serta Perbedaan GPU dan VGA | erablue.id,2
-Q15,D016,"AMD Radeon Salip Penjualan Nvidia GeForce, Lonjakan Harga GPU Jadi Penentu",1
-Q15,D013,"Apa itu VGA? Pengertian, Fungsi dan Jenisnya",1
-Q15,D017,"Harga GPU Makin Tidak Terjangkau, Pengiriman Kartu Grafis Dunia Anjlok 9,9 Persen",1
-Q15,D018,"Nvidia Pangkas Pembiayaan AI, Mengapa Kartu Grafis GeForce Tetap Mahal hingga 2027?",1
-Q15,D011,Mengenal GPU dan Perkembanganya dalam Dunia Komputer,2
-Q15,D015,"Mengenal NVIDIA GeForce: Fungsi, Fitur, dan Daftar Laptopnya | erablue.id",1
-Q15,D007,"Apa Itu Prosesor? Ini Pengertian, Fungsi, dan Cara Kerjanya! | erablue.id",0
+Q01,D399,DDR5 SDRAM - Spesifikasi standar JEDEC,2
+Q01,D395,DDR5 SDRAM - Pengantar,2
+Q01,D398,DDR5 SDRAM - Kode koreksi kesalahan internal (On-die ECC),2
+Q01,D396,DDR5 SDRAM - Arsitektur subkanal ganda mandiri,2
+Q01,D397,DDR5 SDRAM - Pengatur daya terintegrasi (PMIC),2
+Q01,D155,Memori akses acak - DRAM (Dynamic RAM),1
+Q01,D356,Lenovo LOQ - Lenovo LOQ Tower,0
+Q01,D273,DDR - Perkembangan pada era DDR5 dan seterusnya,2
+Q01,D219,SiPearl - Rhea1,0
+Q01,D158,Memori akses acak - Kemasan dan faktor bentuk modul,1
+Q01,D161,Memori akses acak - Fenomena dinding memori (Memory wall),1
+Q02,D295,Unit pemroses grafis - GPU decoding dan encoding video dipercepat,2
+Q02,D293,Unit pemroses grafis - Perusahaan GPU,1
+Q02,D205,GeForce - GPU Terintegrasi Papan Induk Komputer Meja,1
+Q02,D206,GeForce - Nomenklatur,1
+Q02,D143,Kartu grafis - Unit Pemrosesan Grafik,2
+Q02,D292,Unit pemroses grafis - 2010 hingga sekarang,1
+Q02,D288,Unit pemroses grafis - Pengantar,2
+Q02,D012,AMD - Kombinasi divisi GPU dan CPU,1
+Q02,D204,GeForce - GPU Seluler (Mobile),1
+Q02,D011,AMD - Radeon dalam AMD,1
+Q02,D294,Unit pemroses grafis - Fungsi komputasi,2
+Q02,D296,Unit pemroses grafis - Kartu grafis dedikasi,2
+Q02,D184,NVIDIA - DGX,1
+Q02,D202,GeForce - GeForce seri 30,1
+Q03,D175,NVIDIA - Pengantar,1
+Q03,D329,Komputer mejantara - Jenis-Jenis Komputer Mejantara,1
+Q03,D354,Lenovo LOQ - Lenovo LOQ (Seri Standar),1
+Q03,D338,Intel Core - Skema sufiks dan penomoran model,1
+Q03,D088,Qualcomm Snapdragon - Lini produk,1
+Q03,D357,Lenovo LOQ - Penerimaan kritis,1
+Q03,D418,IPhone 16 Pro - Hardware,1
+Q03,D095,Intel Xeon - Pengantar,1
+Q03,D066,Daftar kode prosesor - Pengantar,1
+Q03,D051,X86 - IA32e/AMD64/x64/x86-64 Compatibility Mode,1
+Q03,D213,Pentium III - Pengantar,1
+Q03,D310,Dual Core - Pengantar,1
+Q04,D313,Dual Core - Insentif Komersial,2
+Q04,D310,Dual Core - Pengantar,2
+Q04,D311,Dual Core - Istilah,2
+Q04,D314,Dual Core - Keunggulan,2
+Q04,D068,Intel Core 2 - Intel Core 2 Duo,2
+Q04,D335,Intel Core - Era Core dan Core 2 (2006–2008),2
+Q04,D334,Intel Core - Pengantar,2
+Q04,D432,Ryzen - Sejarah,1
+Q04,D312,Dual Core - Pengembangan,2
+Q04,D162,Celeron - Pengantar,1
+Q04,D214,Modul multikeping - Jenis IC penyusun,1
+Q04,D459,Xiaomi - Mi TV,0
+Q04,D012,AMD - Kombinasi divisi GPU dan CPU,1
+Q05,D106,Intel Xeon - Dempsey,0
+Q05,D155,Memori akses acak - DRAM (Dynamic RAM),2
+Q05,D395,DDR5 SDRAM - Pengantar,1
+Q05,D499,Athlon 64 - Latar belakang,0
+Q05,D272,DDR - Karakteristik fisik dan kelistrikan,2
+Q05,D158,Memori akses acak - Kemasan dan faktor bentuk modul,1
+Q05,D419,X68000 - Pengantar,0
+Q05,D009,AMD - CPU dan APU berbasis Zen,0
+Q05,D109,Windows Vista - Kebutuhan perangkat keras,0
+Q05,D043,Pentium - Prosesor Pentium Generasi Kedua,0
+Q05,D423,X68000 - Opsional upgrade,0
+Q05,D213,Pentium III - Pengantar,0
+Q05,D320,Nintendo DS - Spesifikasi,1
+Q06,D432,Ryzen - Sejarah,1
+Q06,D431,Ryzen - Pengantar,2
+Q06,D395,DDR5 SDRAM - Pengantar,0
+Q06,D216,Modul multikeping - Prosesor AMD,1
+Q06,D009,AMD - CPU dan APU berbasis Zen,1
+Q06,D355,"Lenovo LOQ - Lenovo LOQ ""e"" (Essential)",1
+Q06,D354,Lenovo LOQ - Lenovo LOQ (Seri Standar),1
+Q06,D353,Lenovo LOQ - Karakteristik dan spesifikasi umum,1
+Q06,D313,Dual Core - Insentif Komersial,0
+Q06,D336,"Intel Core - Era Core i3, i5, i7, dan i9 (2008–2023)",0
+Q06,D334,Intel Core - Pengantar,0
+Q07,D342,VGA - VRAM (Video RAM),2
+Q07,D203,GeForce - GeForce seri 40,2
+Q07,D353,Lenovo LOQ - Karakteristik dan spesifikasi umum,1
+Q07,D201,GeForce - GeForce seri 20 dan seri 16,1
+Q07,D146,Kartu grafis - Memori video,2
+Q07,D284,MacOS - Mac OS X 10.2 Jaguar,0
+Q07,D140,Kartu grafis - Penggunaan daya,1
+Q07,D202,GeForce - GeForce seri 30,1
+Q07,D013,AMD - Radeon Technologies Group (RTG),1
+Q07,D210,GeForce - Nvidia App,0
+Q07,D137,Kartu grafis - Pengantar,2
+Q08,D336,"Intel Core - Era Core i3, i5, i7, dan i9 (2008–2023)",1
+Q08,D335,Intel Core - Era Core dan Core 2 (2006–2008),1
+Q08,D434,Dell Studio - Studio 14,1
+Q08,D435,Dell Studio - Studio 15,1
+Q08,D334,Intel Core - Pengantar,1
+Q08,D160,Memori akses acak - Pemanfaatan fungsional khusus,2
+Q08,D463,MS-DOS - MS-DOS versi 3.xx,0
+Q08,D410,Intel Core i7 - Pengantar,1
+Q08,D154,Memori akses acak - SRAM (Static RAM),1
+Q08,D437,Dell Studio - Studio XPS 16,1
+Q08,D338,Intel Core - Skema sufiks dan penomoran model,1
+Q08,D337,"Intel Core - Era Core Ultra dan penamaan ""Series"" (2023–sekarang)",1
+Q09,D298,Unit pemroses grafis - Pemrosesan grafis hybrid,0
+Q09,D126,Task Manager (Windows) - Performa,0
+Q09,D418,IPhone 16 Pro - Hardware,1
+Q09,D020,Sistem operasi - Prosesor,0
+Q09,D175,NVIDIA - Pengantar,0
+Q09,D329,Komputer mejantara - Jenis-Jenis Komputer Mejantara,0
+Q09,D127,Task Manager (Windows) - Proses tab,0
+Q09,D354,Lenovo LOQ - Lenovo LOQ (Seri Standar),1
+Q09,D338,Intel Core - Skema sufiks dan penomoran model,0
+Q09,D160,Memori akses acak - Pemanfaatan fungsional khusus,2
+Q09,D277,Tablet Android Vizio - Vizio's Windows 8 tablet,0
+Q09,D463,MS-DOS - MS-DOS versi 3.xx,0
+Q09,D281,Samsung Galaxy A10 - Pengantar,0
+Q09,D145,Kartu grafis - Video BIOS,0
+Q09,D154,Memori akses acak - SRAM (Static RAM),1
+Q09,D159,Memori akses acak - Modul tak terdaftar vs. terdaftar (ECC dan RDIMM),1
+Q09,D380,Xperia Play - Perangkat keras,0
+Q10,D113,Intel Itanium - Cara kerja instruksi,0
+Q10,D204,GeForce - GPU Seluler (Mobile),2
+Q10,D148,Kartu grafis - Video Graphics Array (VGA) (DE-15),1
+Q10,D295,Unit pemroses grafis - GPU decoding dan encoding video dipercepat,2
+Q10,D438,Dell Studio - Isu,1
+Q10,D433,Dell Studio - Pengantar,1
+Q10,D068,Intel Core 2 - Intel Core 2 Duo,1
+Q10,D289,Unit pemroses grafis - 1970-an,1
+Q10,D296,Unit pemroses grafis - Kartu grafis dedikasi,2
+Q10,D299,Unit pemroses grafis - External GPU (eGPU),2
+Q10,D422,X68000 - Prosesor,0
+Q10,D435,Dell Studio - Studio 15,1
+Q10,D357,Lenovo LOQ - Penerimaan kritis,1
+Q11,D407,Pencatu daya komputer - Faktor bentuk lainnya,0
+Q11,D498,Athlon 64 - Pengantar,1
+Q11,D242,Socket-2 - Pengantar,0
+Q11,D023,Arsitektur ARM - Pengantar,1
+Q11,D118,Desain prosesor - Pengantar,2
+Q11,D182,NVIDIA - Dukungan perangkat lunak sumber terbuka,0
+Q11,D208,GeForce - Pihak Ketiga yang Bebas dan Sumber Terbuka,0
+Q11,D268,Socket-6 - Pengantar,0
+Q11,D033,Unit pemroses pusat - Dekode,2
+Q11,D133,Sejarah Microsoft Windows - Windows NT,0
+Q11,D339,VGA - Pengantar,0
+Q11,D024,Arsitektur ARM - Sejarah,1
+Q11,D248,RISC - Pemanfaatan perangkat keras,1
+Q12,D139,Kartu grafis - Grafis khusus vs terintegrasi,1
+Q12,D268,Socket-6 - Pengantar,0
+Q12,D245,RISC - RISC dan MIPS,0
+Q12,D281,Samsung Galaxy A10 - Pengantar,0
+Q12,D129,Sejarah Microsoft Windows - Kesuksesan dengan Windows 3.0,0
+Q12,D423,X68000 - Opsional upgrade,1
+Q12,D341,VGA - DRAM (Dynamic RAM),2
+Q12,D453,IOS 13 - Pengantar,0
+Q12,D160,Memori akses acak - Pemanfaatan fungsional khusus,2
+Q12,D147,Kartu grafis - RAMDAC,1
+Q12,D462,MS-DOS - MS-DOS versi 2.xx,0
+Q12,D286,MacOS - Mac OS X 10.6 Snow Leopard,0
+Q12,D082,IOS - Enskripsi,0
+Q12,D383,PlayStation 3 - Gunakan dalam superkomputer,0
+Q13,D068,Intel Core 2 - Intel Core 2 Duo,1
+Q13,D069,Intel Core 2 - Inovasi,1
+Q14,D342,VGA - VRAM (Video RAM),2
+Q14,D146,Kartu grafis - Memori video,2
+Q14,D284,MacOS - Mac OS X 10.2 Jaguar,0
+Q14,D201,GeForce - GeForce seri 20 dan seri 16,2
+Q14,D423,X68000 - Opsional upgrade,1
+Q14,D295,Unit pemroses grafis - GPU decoding dan encoding video dipercepat,1
+Q14,D293,Unit pemroses grafis - Perusahaan GPU,1
+Q14,D205,GeForce - GPU Terintegrasi Papan Induk Komputer Meja,1
+Q14,D206,GeForce - Nomenklatur,1
+Q14,D143,Kartu grafis - Unit Pemrosesan Grafik,2
+Q14,D204,GeForce - GPU Seluler (Mobile),2
+Q14,D288,Unit pemroses grafis - Pengantar,2
+Q14,D294,Unit pemroses grafis - Fungsi komputasi,2
+Q14,D296,Unit pemroses grafis - Kartu grafis dedikasi,2
+Q15,D143,Kartu grafis - Unit Pemrosesan Grafik,2
+Q15,D137,Kartu grafis - Pengantar,2
+Q15,D298,Unit pemroses grafis - Pemrosesan grafis hybrid,1
+Q15,D145,Kartu grafis - Video BIOS,1
+Q15,D179,NVIDIA - Kontroversi driver web Apple/Nvidia,0
+Q15,D142,Kartu grafis - Industri,1
+Q15,D187,GeForce - GeForce 256,1
+Q15,D206,GeForce - Nomenklatur,1
+Q15,D141,Kartu grafis - Ukuran,1
+Q15,D348,VGA - VGA AGP,1
+Q15,D108,Windows Vista - Antarmuka grafis,1
+Q15,D002,AMD - Sejarah,1
+Q15,D406,Pencatu daya komputer - Penghubung,0
+Q15,D340,VGA - Fungsi,1
+Q15,D010,AMD - ATI sebelum akuisisi AMD,1
+Q15,D203,GeForce - GeForce seri 40,2
+Q15,D144,Kartu grafis - Penyekat panas,1
